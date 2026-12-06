@@ -9,7 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="10.0.12" />
-    <PackageReference Include="CodeBrix.Platform.ApacheLicenseForever" Version="1.0.279.30" />
+    <PackageReference Include="CodeBrix.Platform.ApacheLicenseForever" Version="1.0.291.1177" />
     <!-- ⚠ THESE TWO MOVE WITH THE TEXINFO PIN. The 2026-08-27 Texinfo pair
          (Texinfo2Pdf 1.0.240.201 -> Html2Pdf 1.0.240.106) asks for Roboto
          >= 1.0.240.51 and Roboto Mono >= 1.0.238.534, and a lower pin here is a

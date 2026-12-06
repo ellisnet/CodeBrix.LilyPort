@@ -55,7 +55,6 @@
       Nothing in this repo may reach outside the repo with a filesystem
       reference; package references are the only permitted external edge.
     -->
-    <!--was previously: <ProjectReference Include="..\..\..\..\CodeBrix.LilyScheme\src\CodeBrix.LilyScheme\CodeBrix.LilyScheme.csproj" />-->
     <PackageReference Include="CodeBrix.LilyScheme.LgplLicenseForever" Version="1.0.284.1028" />
   </ItemGroup>
 
